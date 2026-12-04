@@ -22,3 +22,20 @@ when tryting to convert into no
 1 -> true and  0 -> false
 "" -> false & "name" -> true 
 */
+
+// ************************OPERATIONS*************************
+
+console.log(2+2);
+console.log("hello" + " sir!");
+
+console.log("1" + 2); 
+console.log(1 + "2");
+console.log(1 + 2 + "2");  // if str is at end , then Js first perform prev oprtn then converts to str .  
+console.log("1" + 2 + 2 );  // if str is at start then , Js directly converts all to str and adds .  
+
+console.log(+true);
+console.log(+"");
+
+
+
+

@@ -1,0 +1,28 @@
+Data types are divided into types based on how they are accessed ( by value or reference )
+
+1. Primitive Data Types 
+Number , String , Boolean , Null , Undefined , Symbol , BigInt 
+let value = 102 
+let name = "hello"
+let isLoggedIn = true 
+let score = null 
+let score ; 
+let id = Symbol('123')
+let bigNumber = 2372387281293n
+
+
+
+2. Reference ( Non-Primitive )
+Arrays , Objects , Functions 
+let hero = ["ironman" , "hulk" , "wolverine"]
+let details = {
+    name: "she" , 
+    age : 29
+}
+const myfunc = function(){
+    console.log(" Hello World! ")
+}
+
+
+
+* Js is a dynamically types lang means we do not need to mention the datatpyes . It identifies on own . 
